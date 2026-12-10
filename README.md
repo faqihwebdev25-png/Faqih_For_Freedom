@@ -1,4 +1,4 @@
-<!-- Pixel Anime Kimi no NaWa Banner (Upload your file to assets/kiminonawa-pixel.gif or assets/kiminonawa-pixel.png) -->
+<!-- Pixel Anime Kimi no NaWa Banner (Replace ./assets/kiminonawa-pixel.gif with your own uploaded pixel GIF/image in this repo) -->
 <div align="center">
   <img src="./assets/kiminonawa-pixel.gif" alt="Pixel Anime Kimi no NaWa Twilight Sky Banner" width="100%" />
   <h1>Faqih_For_Freedom</h1>
