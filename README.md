@@ -1,108 +1,100 @@
-# 🌙 Hey, I'm a Developer in Another World!
+# 🌊 Welcome to My Little Digital World
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=9D8CFF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;System+Architect+Enthusiast;Schema+%26+Database+Designer;Prototype+Builder;Introvert+by+Nature%2C+Developer+by+Passion" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=22&duration=3500&pause=1000&color=87CEEB&center=true&vCenter=true&width=600&lines=Lost+in+the+digital+ocean...;Full+Stack+Developer;Designing+systems+and+building+dreams;Just+another+introverted+coder." />
 
-### 「静かな世界で、無限のコードを。」
+### 🌅 「Somewhere between dreams and reality」
 
-*Quiet in reality, limitless in imagination.*
+*An introverted soul building things in a digital world.*
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 🌴 About Me
 
 ```yaml
 name: Anonymous Developer
 role: Full Stack Developer
-personality: Introvert
-mindset: System Thinker
+personality: Introverted
+location: Somewhere by the sea 🌊
+mood: Peaceful & Curious
+currently: Building something meaningful
+
 interests:
   - Full Stack Development
-  - Database & Schema Design
+  - Database Schema Design
   - System Architecture
   - Prototyping & UI/UX
   - Software Engineering
-  - Creative Problem Solving
-
-currently: Learning & Building
-motto: "Think. Design. Build. Repeat."
+  - Pixel Art & Anime
 ```
 
-I'm an introverted developer who enjoys exploring technology, designing systems, and turning ideas into functional applications.
+A quiet developer who finds peace in coding, designing systems, and exploring new ideas.
 
-I love working behind the scenes, experimenting with new concepts, and building things from scratch.
+I enjoy turning simple thoughts into complex systems, building applications from scratch, and learning something new every day.
 
-## ⚡ What I Do
+## 🏝️ What I Build
 
-- 🌐 **Full Stack Development** — Building frontend and backend applications.
-- 🗄️ **Schema Design** — Structuring databases and data relationships.
-- 🏗️ **System Design** — Planning scalable and maintainable architectures.
-- 🎨 **Prototyping** — Turning concepts into interactive prototypes.
-- 🧩 **Problem Solving** — Breaking complex problems into simple solutions.
-- 📚 **Continuous Learning** — Exploring new technologies and ideas.
+| Field | Interests |
+|---|---|
+| 🌐 Development | Full Stack, Frontend, Backend |
+| 🗄️ Database | Schema Design, Data Modeling |
+| 🏗️ Architecture | System Design, API Architecture |
+| 🎨 Design | UI/UX, Wireframes, Prototypes |
+| ⚙️ Engineering | Problem Solving, Optimization |
 
-## 🛠️ Tech & Interests
+## 💻 My Tech World
 
-**Development**
-- Frontend Development
-- Backend Development
-- REST API Design
-- Database Management
+**Languages & Development**
 
-**Architecture & Engineering**
-- Database Schema
-- System Architecture
-- Software Design
-- Data Modeling
+- HTML • CSS • JavaScript • TypeScript
+- React • Node.js • Python
 
-**Creative & Planning**
-- UI/UX Design
-- Wireframing
-- Prototyping
-- Technical Documentation
+**Database & Tools**
 
-## 🎧 Beyond The Code
+- MySQL
+- Git & GitHub
 
-- 🌙 Late-night coding sessions.
-- 🎌 Anime and fictional worlds.
-- 🎵 Music while debugging.
-- 🎮 Gaming and exploring digital worlds.
-- 🧠 Thinking about systems and possibilities.
+*Always exploring new technologies.*
 
-## 📊 GitHub Activity
+## 🌌 Current Activities
+
+- 🌱 Learning new development techniques.
+- 🔨 Building full-stack applications.
+- 🧩 Exploring system architecture.
+- 🎨 Designing prototypes and interfaces.
+- 🌊 Enjoying the quiet moments.
+
+## 🎧 Outside The Terminal
+
+- 🎌 Watching anime.
+- 🌊 Dreaming about peaceful seaside places.
+- 🎮 Playing games.
+- 🎵 Listening to music.
+- 🌙 Coding during quiet nights.
+
+## 📊 GitHub Journey
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=87CEEB&icon_color=87CEEB" width="48%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="65%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=87CEEB" width="48%" />
 
 </div>
 
-## 🌌 My Philosophy
-
-> "A quiet mind can build an entire universe."
-
-```javascript
-while (true) {
-    think();
-    design();
-    prototype();
-    build();
-    debug();
-    learn();
-}
-```
+---
 
 <div align="center">
 
-### 🌙 Thanks for visiting my little universe.
+### 🌊 A little quote from my world
 
-*Stay curious. Keep building. Never stop exploring.*
+*"The ocean is vast, and so are the things I have yet to learn."*
+
+**Think slowly. Build carefully. Dream endlessly.**
+
+🌅 Thanks for visiting my little corner of the internet.
 
 </div>
